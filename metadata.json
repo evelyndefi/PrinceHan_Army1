@@ -1,0 +1,6 @@
+{
+  "name": "Memecoin Presentation Framework",
+  "description": "A high-end, interactive, and customizable landing page framework with simulated on-chain stats, wallet adapters, and adaptive visual identity theme presets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
